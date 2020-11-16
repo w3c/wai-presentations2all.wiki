@@ -16,4 +16,4 @@ Do not include:
 * Specific guidance on physical facility accessibility (link to resources instead)
 
 To be added:
-* Considerations for remote meetings
+* [Considerations for remote meetings](https://github.com/w3c/wai-presentations2all/issues/13)
