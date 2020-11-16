@@ -10,10 +10,9 @@ _(For example, here is the [criteria for including a check in "easy checks"](htt
 Include:
 * Guidance for organizers and speakers
 * ...
+* To be added: [Considerations for remote meetings](https://github.com/w3c/wai-presentations2all/issues/13)
 
 Do not include:
 * Specific guidance on making handout files themselves accessible &mdash; e.g., PowerPoint reading order (link to resources instead)
 * Specific guidance on physical facility accessibility (link to resources instead)
 
-To be added:
-* [Considerations for remote meetings](https://github.com/w3c/wai-presentations2all/issues/13)
