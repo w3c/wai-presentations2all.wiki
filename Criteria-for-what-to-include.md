@@ -12,7 +12,7 @@ Include:
 * ...
 * To be added: [Considerations for remote meetings](https://github.com/w3c/wai-presentations2all/issues/13)
 
-Do not include:
+Do not include (out of scope):
 * Specific guidance on making handout files themselves accessible &mdash; e.g., PowerPoint reading order (link to resources instead)
 * Specific guidance on physical facility accessibility (link to resources instead)
 
